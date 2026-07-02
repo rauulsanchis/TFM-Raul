@@ -1,0 +1,43 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kvicent-web (Next.js dev)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:\\Users\\rauls\\OneDrive\\Escritorio\\kvicent-web",
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "kvicent-web (Next.js prod preview)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "C:\\Users\\rauls\\OneDrive\\Escritorio\\kvicent-web",
+        "run",
+        "start"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "TFM — run_experiments",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "scripts/run_experiments.py"
+      ],
+      "port": 0
+    },
+    {
+      "name": "TFM — analyze_results",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "scripts/analyze_results.py"
+      ],
+      "port": 0
+    }
+  ]
+}
